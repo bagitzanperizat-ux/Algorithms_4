@@ -1,0 +1,37 @@
+id,algorithm name,vertices,total cost,execution_time_ns,operation_count,scc_count
+data/small_1.json,SCC (Tarjan),8,,778900,26,8
+data/small_1.json,Topological sort (Kahn),8,,874000,18,8
+data/small_1.json,DAG Shortest (sum distances),8,34,00,616800,7,8
+data/small_1.json,DAG Longest (critical path),8,36,00,1002000,7,8
+data/small_2.json,SCC (Tarjan),8,,28600,19,8
+data/small_2.json,Topological sort (Kahn),8,,20000,30,8
+data/small_2.json,DAG Shortest (sum distances),8,13,00,18300,9,8
+data/small_2.json,DAG Longest (critical path),8,13,00,15300,9,8
+data/small_3.json,SCC (Tarjan),9,,35000,36,7
+data/small_3.json,Topological sort (Kahn),9,,23500,47,7
+data/small_3.json,DAG Shortest (sum distances),9,37,00,23700,17,7
+data/small_3.json,DAG Longest (critical path),9,65,00,22100,17,7
+data/medium_1.json,SCC (Tarjan),15,,36300,55,6
+data/medium_1.json,Topological sort (Kahn),15,,18700,60,6
+data/medium_1.json,DAG Shortest (sum distances),15,134,00,32200,38,6
+data/medium_1.json,DAG Longest (critical path),15,443,00,32800,38,6
+data/medium_2.json,SCC (Tarjan),16,,47400,39,16
+data/medium_2.json,Topological sort (Kahn),16,,31200,84,16
+data/medium_2.json,DAG Shortest (sum distances),16,0,00,26500,38,16
+data/medium_2.json,DAG Longest (critical path),16,0,00,17900,38,16
+data/medium_3.json,SCC (Tarjan),18,,48500,76,6
+data/medium_3.json,Topological sort (Kahn),18,,18900,97,6
+data/medium_3.json,DAG Shortest (sum distances),18,197,00,37900,72,6
+data/medium_3.json,DAG Longest (critical path),18,782,00,33100,72,6
+data/large_1.json,SCC (Tarjan),25,,45600,90,6
+data/large_1.json,Topological sort (Kahn),25,,16400,109,6
+data/large_1.json,DAG Shortest (sum distances),25,458,00,38500,111,6
+data/large_1.json,DAG Longest (critical path),25,858,00,34500,111,6
+data/large_2.json,SCC (Tarjan),35,,52800,150,6
+data/large_2.json,Topological sort (Kahn),35,,15100,120,6
+data/large_2.json,DAG Shortest (sum distances),35,0,00,37800,111,6
+data/large_2.json,DAG Longest (critical path),35,0,00,44300,111,6
+data/large_3.json,SCC (Tarjan),45,,45800,131,45
+data/large_3.json,Topological sort (Kahn),45,,58600,206,45
+data/large_3.json,DAG Shortest (sum distances),45,36,00,41400,115,45
+data/large_3.json,DAG Longest (critical path),45,36,00,36800,115,45
